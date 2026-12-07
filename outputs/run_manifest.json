@@ -1,0 +1,96 @@
+{
+  "prepared_at_utc": "2026-12-06T23:44:34.548793+00:00",
+  "study_counties": {
+    "001": "Alameda",
+    "013": "Contra Costa"
+  },
+  "lodes_year": 2024,
+  "tiger_year": 2024,
+  "acs_year": 2024,
+  "transit_feeds": [
+    "bart_gtfs.zip"
+  ],
+  "source_files": {
+    "ca_wac_S000_JT00_2024.csv.gz": {
+      "url": "https://lehd.ces.census.gov/data/lodes/LODES8/ca/wac/ca_wac_S000_JT00_2024.csv.gz",
+      "downloaded_at_utc": "2026-12-06T23:42:56.457837+00:00",
+      "sha256": "d48ce18d196518c1245f36a00dd8a9ba47c7e8d9714b873448660d2067e51eb1"
+    },
+    "acsdt5y2024-b08201.dat": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat",
+      "downloaded_at_utc": "2026-12-06T23:42:58.087012+00:00",
+      "sha256": "2f64e698223ba83f97b67dde4a34961a02f230e0359ffc69b9657b89a3df6b4d"
+    },
+    "tl_2024_06_tract.zip": {
+      "url": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_06_tract.zip",
+      "downloaded_at_utc": "2026-12-06T23:42:59.015963+00:00",
+      "sha256": "8ad60e582b4d61be94ac072a4dd80d763255c0c987c616c7e6f9ffc7ee0bd318"
+    },
+    "tl_2024_06_bg.zip": {
+      "url": "https://www2.census.gov/geo/tiger/TIGER2024/BG/tl_2024_06_bg.zip",
+      "downloaded_at_utc": "2026-12-06T23:42:59.959870+00:00",
+      "sha256": "8de5b76a4e747f0eb294e8e269c75cf461cc8bb9f684cae58aca0ddfc837f77b"
+    },
+    "bart_gtfs.zip": {
+      "url": "https://www.bart.gov/dev/schedules/google_transit.zip",
+      "downloaded_at_utc": "2026-12-06T23:43:00.130255+00:00",
+      "sha256": "4615d50a164acc8e6e99fee42b74ffd9663e9db40aa9cdb7c556d62a9beefd05"
+    },
+    "acs_2024_tracts.csv": {
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b08201.dat",
+      "vintage": 2024,
+      "tables": [
+        "B08201_E001",
+        "B08201_E002"
+      ],
+      "downloaded_at_utc": "2026-12-06T23:44:31.989944+00:00",
+      "sha256": "5e42e521e445752f2d7d3bbae9ab0debebb226c4be95a014a9ac70620379e248"
+    }
+  },
+  "origin_tracts": 617,
+  "origin_tracts_excluded_no_household_estimate": 4,
+  "job_destination_block_groups": 1840,
+  "osm_pbf_expected_at": "data/raw/east_bay.osm.pbf",
+  "routed_at_utc": "2026-12-07T00:20:54.903335+00:00",
+  "departure_date": "2026-08-18",
+  "departure_start_time": "07:00",
+  "departure_window_minutes": 15,
+  "travel_time_percentile": 50,
+  "max_travel_minutes": 60,
+  "walk_speed_kmh": 3.6,
+  "job_access_cutoffs_minutes": [
+    30,
+    45,
+    60
+  ],
+  "osm_source_url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf",
+  "gtfs_feed_files_used": [
+    "data/raw/bart_gtfs.zip"
+  ],
+  "routing_input_checksums_sha256": {
+    "data/raw/east_bay.osm.pbf": "7ab7ce70527bbbfcc476a078811cee7b898a81c3383ef7018c77268e80f4a1b1",
+    "data/raw/bart_gtfs.zip": "4615d50a164acc8e6e99fee42b74ffd9663e9db40aa9cdb7c556d62a9beefd05"
+  },
+  "gtfs_service_coverage": {
+    "bart_gtfs.zip": {
+      "feed_info": {
+        "feed_publisher_name": "Bay Area Rapid Transit",
+        "feed_version": "72",
+        "feed_start_date": "20260112",
+        "feed_end_date": "20260830"
+      },
+      "calendar_start_date": "20260810",
+      "calendar_end_date": "20270110",
+      "analysis_date": "2026-08-18",
+      "active_service_ids_on_analysis_date": 3,
+      "has_service_on_analysis_date": true,
+      "feed_info_valid_on_analysis_date": true
+    }
+  },
+  "software": {
+    "python": "3.11.16",
+    "r5py": "1.1.7",
+    "r5_java_heap_limit": "5G",
+    "dependency_lock": "requirements-lock.txt"
+  }
+}
