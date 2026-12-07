@@ -139,7 +139,7 @@ This is a descriptive tract-level association. It does not show that no-vehicle 
 
 ## Evaluation and robustness checks
 
-Before using results in a resume or presentation:
+Recommended checks before extending the analysis:
 
 - Inspect GTFS feed dates and service calendars; rerun for a second weekday and a second departure window.
 - Compare 30-, 45-, and 60-minute cutoffs, and report whether the equity pattern changes.
@@ -159,14 +159,6 @@ Before using results in a resume or presentation:
 - Tracts without a valid positive ACS household denominator are excluded from routing and the no-vehicle-share comparison; this affects only the equity origin sample, not the published ACS table.
 - A 15-minute departure window and median routing result capture only part of the schedule variability; they do not model all possible travel experiences. Check a longer window as a robustness test if compute resources permit.
 - The analysis does not estimate the effect of a proposed service change. A causal or policy-impact claim would require an explicit intervention design and additional validation.
-
-## Resume wording
-
-This wording describes the included BART-only baseline; make sure you understand and can explain the method before using it:
-
-> Built a Python transit-accessibility pipeline for 617 East Bay census tracts, combining BART GTFS, OpenStreetMap, 2024 LODES, ACS, and TIGER/Line data; used R5 to estimate 30/45/60-minute job access and built a Streamlit map. Median 45-minute BART access was 2.3K jobs in the lowest no-vehicle-household-share quintile versus 36.2K in the highest (descriptive tract-level comparison).
-
-For a stronger final resume entry, add your own robustness check and explain why the high no-vehicle-share tracts also have higher modeled access in this BART-only analysis.
 
 ## License and attribution
 
