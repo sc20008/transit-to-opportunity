@@ -1,0 +1,1 @@
+The current baseline includes tract-level CSV and GeoJSON outputs, the no-vehicle-share quintile summary, a static figure, and a source/run manifest. Regenerate them with `python -m src.run_accessibility` and `python -m src.make_figure` after refreshing the input data.
