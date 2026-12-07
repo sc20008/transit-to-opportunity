@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+__pycache__/
+.DS_Store
+.env
+data/raw/*
+data/processed/*
+!data/raw/README.md
+!data/processed/README.md
